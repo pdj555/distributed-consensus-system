@@ -28,10 +28,10 @@ mvn clean verify
 
 ## What it does
 
-- **Pure core.** `raft-core` implements the Raft state machine with zero I/O. Election timers, log replication, and commit advancement are all driven by explicit inputs. Testable without a network.
-- **Netty transport.** `raft-transport` handles RPC encoding and delivery over Netty. The core never sees a socket.
-- **Durable storage.** `raft-storage` persists the log as memory-mapped segments with snapshotting. Crash recovery replays from the last snapshot.
-- **Admin and stress tools.** `raft-cli` ships cluster administration and load generation. `raft-integtest` runs wire-level tests against real sockets.
+- Pure core. `raft-core` implements the Raft state machine with zero I/O. Election timers, log replication, and commit advancement are all driven by explicit inputs. Testable without a network.
+- Netty transport. `raft-transport` handles RPC encoding and delivery over Netty. The core never sees a socket.
+- Durable storage. `raft-storage` persists the log as memory-mapped segments with snapshotting. Crash recovery replays from the last snapshot.
+- Admin and stress tools. `raft-cli` ships cluster administration and load generation. `raft-integtest` runs wire-level tests against real sockets.
 
 ## Module layout
 
